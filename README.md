@@ -6,5 +6,5 @@ Welcome to my Python learning journey!
 - Operators
 - variables
 - slice and string slicing
-- **Goal**
+- ##**Goal**
 - To develop Python programming skills.
