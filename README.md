@@ -1,8 +1,10 @@
 **Python Basics**
 Welcome to my Python learning journey!
-I'm learning Python as part of my Data Science with Agentic AI journey.
-**Topics Practiced**
-Comments & Print statements
-Operators
-**Goal**
-To develop Python programming skills.
+- I'm learning Python as part of my Data Science with Agentic AI journey.
+- **Topics Practiced**
+- Comments & Print statements
+- Operators
+- variables
+- slice and string slicing
+- **Goal**
+- To develop Python programming skills.
