@@ -6,5 +6,7 @@ Welcome to my Python learning journey!
 - Operators
 - variables
 - slice and string slicing
+- find() & index()
+- string methods
 ## **Goal**
 - To develop Python programming skills.
