@@ -8,5 +8,6 @@ Welcome to my Python learning journey!
 - slice and string slicing
 - find() & index()
 - string methods
+- lambda
 ## **Goal**
 - To develop Python programming skills.
